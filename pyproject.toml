@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binary-triage"
+version = "1.0.0"
+description = "Static triage for ELF/PE/unknown binaries: magic, hashes, entropy, strings, imports, suspicious indicators, JSON/Markdown reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mirza CyberHub" }]
+keywords = ["malware-analysis", "binary-analysis", "elf", "pe", "triage", "security"]
+
+[project.scripts]
+binary-triage = "binary_triage.cli:main"
+
+[tool.setuptools]
+packages = ["binary_triage"]
