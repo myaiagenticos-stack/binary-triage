@@ -1,5 +1,12 @@
 # Binary Triage
 
+[![Release](https://img.shields.io/github/v/release/myaiagenticos-stack/binary-triage?color=16A34A&labelColor=07120D)](https://github.com/myaiagenticos-stack/binary-triage/releases/latest) [![Stars](https://img.shields.io/github/stars/myaiagenticos-stack/binary-triage?color=16A34A&labelColor=07120D)](https://github.com/myaiagenticos-stack/binary-triage/stargazers) [![License](https://img.shields.io/github/license/myaiagenticos-stack/binary-triage?color=16A34A&labelColor=07120D)](LICENSE) [![CI](https://github.com/myaiagenticos-stack/binary-triage/actions/workflows/ci.yml/badge.svg)](https://github.com/myaiagenticos-stack/binary-triage/actions/workflows/ci.yml)
+
+![Binary Triage demo](docs/demo.png)
+
+⬇️ [Download v1.0.0](https://github.com/myaiagenticos-stack/binary-triage/releases/latest) · `pipx install git+https://github.com/myaiagenticos-stack/binary-triage`
+
+
 Fast, dependency-free **static triage** for unknown binaries — the first five
 minutes of analysis, automated. It never executes the target.
 
@@ -87,3 +94,8 @@ python3 -m pytest
 ## License
 
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Mirza CyberHub.
+---
+## 🧬 MirzaCyberHub Ecosystem
+[GRIM](https://github.com/myaiagenticos-stack/grim) · [GRIM Network](https://github.com/myaiagenticos-stack/grim-network) · [Binary Triage](https://github.com/myaiagenticos-stack/binary-triage) · [RouterSploit 2026](https://github.com/myaiagenticos-stack/routersploit-2026) · [GRIM OSINT Hunter](https://github.com/myaiagenticos-stack/grim-osint-hunter) · [👤 Profile](https://github.com/myaiagenticos-stack)
+
+⭐ If this tool helps you, a star helps other researchers find it.
